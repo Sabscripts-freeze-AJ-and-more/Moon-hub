@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://gist.githubusercontent.com/scripts-api-true/91a1fde0ecabf650673d42caac96615f/raw/Scripter_s-hub.lua"))()
+loadstring(game:HttpGet("https://gist.githubusercontent.com/scripts-api-true/ac45b48474a62dc9d6c4e0863cd3037e/raw/Scripter_s-hub.lua"))()
